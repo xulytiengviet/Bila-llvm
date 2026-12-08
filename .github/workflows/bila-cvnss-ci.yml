@@ -2,9 +2,6 @@ name: Bila CVNSS CI
 on:
   push:
     branches: [main]
-    paths:
-      - 'mlir/examples/cvnss/**'
-      - '.github/workflows/bila-cvnss-ci.yml'
   pull_request:
     branches: [main]
     paths:
